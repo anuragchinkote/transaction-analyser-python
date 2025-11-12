@@ -1,0 +1,15 @@
+# Virtual environment
+.venv/
+
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+
+# macOS
+.DS_Store
+
+# Local data
+transactions.csv
+detailed_version.py
+# IDE
+.vscode/
